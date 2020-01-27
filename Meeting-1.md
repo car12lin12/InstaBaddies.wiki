@@ -1,14 +1,14 @@
 Friday, January 17, 2020 
 
-Brainstorm 1 Summary
+## Brainstorm 1 Summary
 
-Platform
+**Platform**
 
 Web
 
 
 
-Languages & frameworks
+**Languages & frameworks**
 
 Javascript :
 
@@ -18,7 +18,7 @@ Javascript :
 
 
 
-Database
+**Database**
 
 TBD
 
@@ -28,13 +28,13 @@ SQL?
 
 
 
-UI
+**UI**
 
 TBD
 
 
 
-Extra features
+**Extra features**
 
 ⁃ Ability to add multiple links in the form of buttons on user’s profile
 
