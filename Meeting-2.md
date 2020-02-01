@@ -1,4 +1,4 @@
-Friday, January 24, 2020, 11am - 1pm
+## Friday, January 24, 2020, 11am - 1pm
 
 *Participants : Yordan, Vlad, Stella, Carlin*
 
