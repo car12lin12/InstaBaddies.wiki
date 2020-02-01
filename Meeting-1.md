@@ -1,4 +1,4 @@
-Friday, January 17, 2020 
+## Friday, January 17, 2020 
 
 *Participants : Yordan, Vlad, Stella, Carlin*
 
