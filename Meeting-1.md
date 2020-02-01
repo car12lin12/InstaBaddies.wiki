@@ -1,6 +1,7 @@
 Friday, January 17, 2020 
 
 ## Brainstorm 1 Summary
+*Participants : Yordan, Vlad, Stella, Carlin*
 
 **Platform**
 
