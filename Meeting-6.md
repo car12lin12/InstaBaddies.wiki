@@ -2,8 +2,11 @@
 *Participants : Yordan, Stella, Carlin*
 
 Planned and discussed tasks for next sprint
+
 Finalized for sprint 2 issued tasks for sprint 2
-  Connecting to MongoDB and manipulating database
-  Posting a picture and using FireBase
+
+Connecting to MongoDB and manipulating database
+
+Posting a picture and using FireBase
 
  
