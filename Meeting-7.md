@@ -6,6 +6,7 @@ _Jamil, Carlin, Yordan, Vlad_
 * Look at samples and boilerplates
 * Discuss useful tutorials
 * Discuss database structure
+* Discuss feasibility of Firebase and if it's worth changing
 
 # What to Do
 * Connect front-end (react) with back-end (express)
