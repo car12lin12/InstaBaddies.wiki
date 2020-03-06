@@ -9,5 +9,5 @@ _Carlin, Stella, Vlad, Jamil, Yordan_
 
 # What To Do
 * Understand logistics of Firebase
-* Start building with Firebase
-* Start 3 core features (upload a post, follow a user, comment on a post)
+* Start building and testing with Firebase
+* Start brainstorming requirements for 3 core features (upload a post, follow a user, comment on a post)
