@@ -2,7 +2,7 @@
 _Carlin, Stella, Jamil, Yordan, Vlad_
 _Meeting took place in discord_
 
-# What We did
+# What We Did
 * Discussed additional features: likes, search bar, sorting, multiple linking
 * Sorting: by relevance, popularity, recent
 * Try different testing libraries
