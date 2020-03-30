@@ -1,5 +1,6 @@
 ### Participants
 _Carlin, Stella, Jamil, Yordan, Vlad_
+
 _Meeting took place in discord_
 
 # What We Did
