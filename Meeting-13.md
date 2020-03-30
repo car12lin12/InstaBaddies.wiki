@@ -4,12 +4,10 @@ _Carlin, Stella, Jamil, Yordan_
 _Meeting took place in discord_
 
 # What We Did
-* Discussed additional features: likes, search bar, sorting, multiple linking
-* Sorting: by relevance, popularity, recent
-* Try different testing libraries
-* Unit testing libraries: mocha, sinon, chai or jest
+* The second additional feature decided to be the search
+* The unit testing libraries used decided to be mocha & sinon & chai
+* Agreed on overall architecture diagram
 
 # What To Do
-* Assign overall architecture dessigns
-* Assign uml designs
-* Decide on a testing library
+* Agree on a final design of uml class diagrams: issue is that we don't have classes
+* Create the uml diagrams
