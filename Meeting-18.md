@@ -8,4 +8,5 @@ _Meeting took place on Messenger (35min)_
 * Designed acceptance tests for comment, post, follow, edit profile details
 
 # What To Do
-* Complete acceptance tests for comment, post, follow, edit profile details then add to the repo
+* Stella will fix the comment display, to only open 1 post's comments at a time rather than having multiple open at the same time.
+* Carlin will complete acceptance tests for comment, post, follow, edit profile details then add to the repo
