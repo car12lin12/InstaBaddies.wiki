@@ -8,4 +8,4 @@ _Meeting took place in discord and phone call (30min)_
 * Made diagrams look consistent
 
 # What To Do
-* Ad finalized diagrams to our repo
+* Add finalized diagrams to our repo
